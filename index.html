@@ -6,43 +6,54 @@
     <title>Document</title>
   </head>
   <body>
-    <!-- HTML lists -->
-    <!-- 3 types of list
-      1.orderedlist 2.unordered list 3.discription list-->
+    <!-- HTML tables -->
+    <!-- important HTML table tags -->
+    <table></table>
+    <!-- creates the table-->
+    <tr></tr>
+    <!--creates the row -->
+    <th></th>
+    <!-- creates table heading cell-->
+    <td></td>
+    <!-- creates table data -->
+    <thead></thead>
+    <!-- table heading part -->
+    <tbody></tbody>
+    <!-- creates body part -->
+    <tfoot></tfoot>
+    <!-- creats footer parts-->
+    <caption></caption>
+    <!-- adds a table title -->
 
-    <ol>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JavaScript</li>
-    </ol>
+    <!-- colspan attributes  -->
+    <th colspan="2"></th>
 
-    <ul>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JavaScript</li>
-    </ul>
+    <!-- Rowspan attributes -->
+    <th rowspan="2"></th>
 
-    <dl>
-      <dt>HTML</dt>
-      <dd>Hypertexted markup language</dd>
-      <dt>CSS</dt>
-      <dd>Cascading style sheet</dd>
-      <dt>JavaScript</dt>
-      <dd>Programming language</dd>
-    </dl>
+    <!-- Lets create a full table -->
 
-    <!-- Nested list -->
-    <ol>
-      <li>coffee</li>
-      <li>
-        tea
-        <ul>
-          <li>black tea</li>
-          <li>lemon tea</li>
-        </ul>
-      </li>
-      <li>bread</li>
-      <li>biscuts</li>
-    </ol>
+    <table border="1px">
+      <thead>
+        <tr>
+          <th>HTML</th>
+          <th rowspan="2">CSS</th>
+          <th>Javascript</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>hypertext markup language</td>
+          <td>Cascading style sheet</td>
+          <td>Programming language</td>
+        </tr>
+
+        <tr>
+          <td>10</td>
+          <td>20</td>
+          <td>30</td>
+        </tr>
+      </tbody>
+    </table>
   </body>
 </html>
